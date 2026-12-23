@@ -8,5 +8,51 @@
       "label": "Loodingdongs",
       "href": "https://www.loodingdongs.com/"
     }
-  ]
+  ],
+  "homeLayout": {
+    "template": "sidebar-left",
+    "regions": {
+      "top": [
+        {
+          "type": "image",
+          "src": "/assets/3aa2e4b213a65319a9abc895e7a1206f2a8229fd70f8446e051946b3f0d29a1f.webp",
+          "alt": "Welcome",
+          "href": "https://assets.forge-vtt.com/60576229e24a9f5eaebcd73f/ddb-images/adventures/Curse_of_Strahd/custom%20assets/CoS%20custom%20images%20and%20TotM/Area%20B%20-%20Gates%20of%20Barovia.webp"
+        },
+        {
+          "type": "text",
+          "title": "Welcome to Barovia",
+          "text": "The mists have closed behind you, and the gates do not open twice.\n\nHere is what the party has seen, heard and survived so far: the people they've met, the letters they've found, and the fortunes they were told."
+        }
+      ],
+      "side": [
+        {
+          "type": "browse",
+          "title": ""
+        },
+        {
+          "type": "authors",
+          "title": ""
+        },
+        {
+          "type": "tags",
+          "title": ""
+        }
+      ],
+      "main": [
+        {
+          "type": "recent",
+          "title": "",
+          "count": 5,
+          "look": "list"
+        }
+      ],
+      "bottom": [
+        {
+          "type": "links",
+          "title": ""
+        }
+      ]
+    }
+  }
 }
